@@ -64,3 +64,12 @@ Veri seti **%80 Eğitim (Train)** ve **%20 Test** olarak ayrılmıştır. Üç a
 Yapılan iyileştirmeler sonucunda modelin doğruluk skorundaki (R² Score) artış aşağıdadır:
 
 | Model / Yöntem | R² Başarı Skoru | Açıklama |
+| :--- | :--- | :--- |
+| **Linear Regression** | `0.683` | Temel regresyon modeli (Baseline). |
+| **Random Forest (Base)** | `0.814` | Hiçbir parametre ayarı yapılmadan alınan sonuç. |
+| **GridSearchCV (v1)** | `0.953` | İlk parametre taraması sonucu. |
+| **GridSearchCV (Final)** | **`0.969`** | Optimize edilmiş parametreler (`n_estimators=300`, `max_depth=8` vb.) ile final sonuç. |
+
+> **Sonuç:** Veri önişleme teknikleri (Log Transform) ve doğru algoritma seçimi (Random Forest) ile model başarısı **0.68'den 0.97'ye** yükseltilmiştir.
+
+---
